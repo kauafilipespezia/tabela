@@ -1,0 +1,36 @@
+body{
+    background-image: url(https://wallpapercave.com/wp/wp1933978.png)
+    
+}
+#txt{
+    text-align: center;
+    background-color: rgb(165, 210, 250);
+    border-radius: 8px;
+    /* fundo do texto */
+    margin-left: auto;
+    margin-right: auto;
+    width: 900px;
+    /* centralizar a imagem */
+    border: solid thin black
+    /* adicionar uma borda/contorno */
+}
+
+#detalhe{
+    background-color: rgb(226, 116, 116);
+}
+
+#pop{
+    font-size: 5em;
+    /* tamanho do txt */
+}
+
+#popum{
+    font-size: 2em;
+    /* tamanho do txt */
+    color: rgb(103, 27, 226);
+}
+
+#pop, #popum, td {
+    border: 1px solid black;
+    border-radius: 8px;
+}
